@@ -5,6 +5,8 @@ import { verifyToken, isManager } from "../middleware/authMiddleware.js";
 
 const router = express.Router();
 
+
+
 // Daily Report (Manager only)
 router.get("/daily", verifyToken, isManager, (req, res) => {
     const { date } = req.query;
